@@ -1,0 +1,1354 @@
+{
+  "windows": [
+    {
+      "window": "19 Nov->20 Nov",
+      "pnl": -82.12198726888619,
+      "trades": 25,
+      "rounds": 4,
+      "win": 0,
+      "maxdd": 0.09823268605454505,
+      "leg_pnl": {
+        "NVDAX": -50.51872231222897,
+        "TSLAX": -31.60326495665673
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 13
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007577527237312665,
+          "price": 145.02092379013604,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029677510321011224,
+          "price": 370.2803867688307,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.06819774513581398,
+          "price": 144.48945456197757,
+          "proceeds": 9.84400114203349,
+          "pnl": -0.055998857966509163
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013354879644455048,
+          "price": 369.8316652121746,
+          "proceeds": 4.934118320239368,
+          "pnl": -0.01588167976063115
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013354879644455048,
+          "price": 369.8316652121746,
+          "proceeds": 4.934118320239368,
+          "pnl": -0.01588167976063115
+        },
+        {
+          "bar": 101,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 1.3247798682842857,
+          "price": 370.25698513614583,
+          "notional": 491.0
+        },
+        {
+          "bar": 112,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.455925179123763,
+          "price": 141.93276028168142,
+          "notional": 491.0
+        },
+        {
+          "bar": 241,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.455925179123763,
+          "price": 127.60063715046819,
+          "proceeds": 440.53727654573754,
+          "pnl": -50.46272345426246
+        },
+        {
+          "bar": 241,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 1.3247798682842857,
+          "price": 347.14324832340094,
+          "proceeds": 459.42849840286453,
+          "pnl": -31.571501597135466
+        }
+      ],
+      "nreal": {
+        "NVDAX": 287,
+        "TSLAX": 277
+      }
+    },
+    {
+      "window": "22 Nov->23 Nov",
+      "pnl": 102.64168242848791,
+      "trades": 25,
+      "rounds": 4,
+      "win": 2,
+      "maxdd": 0.019729642554482472,
+      "leg_pnl": {
+        "NVDAX": 90.64782364966773,
+        "TSLAX": 11.993858778820407
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 13
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0080481897642814,
+          "price": 136.5400210712002,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0030205457950179524,
+          "price": 363.8084222435928,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.0724337078785326,
+          "price": 136.58204650144742,
+          "proceeds": 9.883250913680259,
+          "pnl": -0.016749086319739703
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013592456077580788,
+          "price": 362.8373977413672,
+          "proceeds": 4.9269195407111415,
+          "pnl": -0.023080459288857824
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013592456077580788,
+          "price": 362.8373977413672,
+          "proceeds": 4.9269195407111415,
+          "pnl": -0.023080459288857824
+        },
+        {
+          "bar": 102,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 1.3521528238669882,
+          "price": 362.761509898863,
+          "notional": 491.0
+        },
+        {
+          "bar": 142,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.6513442491298997,
+          "price": 134.33655293304275,
+          "notional": 491.0
+        },
+        {
+          "bar": 156,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.6513442491298997,
+          "price": 159.46094912696603,
+          "proceeds": 581.6645727359875,
+          "pnl": 90.66457273598746
+        },
+        {
+          "bar": 160,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 1.3521528238669882,
+          "price": 372.401369410735,
+          "proceeds": 503.0400196973981,
+          "pnl": 12.040019697398122
+        }
+      ],
+      "nreal": {
+        "NVDAX": 288,
+        "TSLAX": 266
+      }
+    },
+    {
+      "window": "23 Nov->24 Nov",
+      "pnl": -10.20230247018958,
+      "trades": 25,
+      "rounds": 4,
+      "win": 1,
+      "maxdd": 0.03482438271210927,
+      "leg_pnl": {
+        "NVDAX": -8.957473770692365,
+        "TSLAX": -1.244828699496864
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 13
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.0068798593524995715,
+          "price": 159.72710250257524,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028796770201617696,
+          "price": 381.6052954224248,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.06191873417249615,
+          "price": 159.19595131533785,
+          "proceeds": 9.84735457904121,
+          "pnl": -0.05264542095878788
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012958546590727961,
+          "price": 383.99466091940917,
+          "proceeds": 4.971036691410834,
+          "pnl": 0.021036691410834862
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012958546590727961,
+          "price": 383.99466091940917,
+          "proceeds": 4.971036691410834,
+          "pnl": 0.021036691410834862
+        },
+        {
+          "bar": 128,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.119723406263518,
+          "price": 157.22836166026684,
+          "notional": 491.0
+        },
+        {
+          "bar": 141,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 1.2794974289301777,
+          "price": 383.36067655104847,
+          "notional": 491.0
+        },
+        {
+          "bar": 241,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.119723406263518,
+          "price": 154.6860687812218,
+          "proceeds": 482.0951716502664,
+          "pnl": -8.904828349733577
+        },
+        {
+          "bar": 241,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 1.2794974289301777,
+          "price": 383.1217555698979,
+          "proceeds": 489.71309791768147,
+          "pnl": -1.2869020823185338
+        }
+      ],
+      "nreal": {
+        "NVDAX": 288,
+        "TSLAX": 257
+      }
+    },
+    {
+      "window": "24 Nov->25 Nov",
+      "pnl": 2.4244962730078896,
+      "trades": 23,
+      "rounds": 3,
+      "win": 1,
+      "maxdd": 0.02332039130152711,
+      "leg_pnl": {
+        "NVDAX": 2.510041146100214,
+        "TSLAX": -0.08554487309187309
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 11
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007378561916367699,
+          "price": 148.93146014839758,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0029147515576664522,
+          "price": 377.01326451293795,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.06640705724730928,
+          "price": 148.4472721132126,
+          "proceeds": 9.848088550931578,
+          "pnl": -0.05191144906842027
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013116382009499033,
+          "price": 374.50416582864034,
+          "proceeds": 4.907227563454063,
+          "pnl": -0.04277243654593654
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.013116382009499033,
+          "price": 374.50416582864034,
+          "proceeds": 4.907227563454063,
+          "pnl": -0.04277243654593654
+        },
+        {
+          "bar": 101,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.297694228590474,
+          "price": 148.74302042541316,
+          "notional": 491.0
+        },
+        {
+          "bar": 241,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.297694228590474,
+          "price": 149.81862306104276,
+          "proceeds": 493.56195259516863,
+          "pnl": 2.561952595168634
+        }
+      ],
+      "nreal": {
+        "NVDAX": 287,
+        "TSLAX": 271
+      }
+    },
+    {
+      "window": "26 Nov->27 Nov SHORT",
+      "pnl": -0.12794316288182017,
+      "trades": 25,
+      "rounds": 4,
+      "win": 2,
+      "maxdd": 0.025574473517690485,
+      "leg_pnl": {
+        "NVDAX": -10.910811871805413,
+        "TSLAX": 10.78286870892405
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 13
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.007048384125444045,
+          "price": 155.90807487819342,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.0028208141314702414,
+          "price": 389.5683830211246,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.06343545712899643,
+          "price": 156.58996875485062,
+          "proceeds": 9.923422893529436,
+          "pnl": 0.02342289352943716
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012693663591616089,
+          "price": 389.17695416627566,
+          "proceeds": 4.9351412524627,
+          "pnl": -0.014858747537298989
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012693663591616089,
+          "price": 389.17695416627566,
+          "proceeds": 4.9351412524627,
+          "pnl": -0.014858747537298989
+        },
+        {
+          "bar": 103,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 1.2616455787064147,
+          "price": 388.78509803278246,
+          "notional": 491.0
+        },
+        {
+          "bar": 132,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.2119228117570966,
+          "price": 152.7150646972319,
+          "notional": 491.0
+        },
+        {
+          "bar": 176,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 1.2616455787064147,
+          "price": 398.1426397262337,
+          "proceeds": 501.81258620399865,
+          "pnl": 10.812586203998649
+        },
+        {
+          "bar": 241,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.2119228117570966,
+          "price": 149.61328142357394,
+          "proceeds": 480.06576523466515,
+          "pnl": -10.93423476533485
+        }
+      ],
+      "nreal": {
+        "NVDAX": 288,
+        "TSLAX": 229
+      }
+    },
+    {
+      "window": "29 Nov->30 Nov",
+      "pnl": 26.3174439513341,
+      "trades": 25,
+      "rounds": 4,
+      "win": 2,
+      "maxdd": 0.0060929257373959905,
+      "leg_pnl": {
+        "NVDAX": 14.826400467834748,
+        "TSLAX": 11.491043483499853
+      },
+      "leg_trades": {
+        "NVDAX": 12,
+        "TSLAX": 13
+      },
+      "trade_log": [
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 97,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 0.00732101954441279,
+          "price": 150.1020443031943,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 0.002687391494802391,
+          "price": 408.90953258033,
+          "notional": 1.1
+        },
+        {
+          "bar": 98,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 0.0658891758997151,
+          "price": 149.83239340209136,
+          "proceeds": 9.862460591421364,
+          "pnl": -0.03753940857863469
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012093261726610759,
+          "price": 408.3168085703999,
+          "proceeds": 4.932944151382853,
+          "pnl": -0.017055848617146374
+        },
+        {
+          "bar": 99,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 0.012093261726610759,
+          "price": 408.3168085703999,
+          "proceeds": 4.932944151382853,
+          "pnl": -0.017055848617146374
+        },
+        {
+          "bar": 126,
+          "symbol": "TSLAX",
+          "side": "buy",
+          "qty": 1.2026457595766236,
+          "price": 407.85825426489475,
+          "notional": 491.0
+        },
+        {
+          "bar": 133,
+          "symbol": "NVDAX",
+          "side": "buy",
+          "qty": 3.3201582703563814,
+          "price": 147.736631828503,
+          "notional": 491.0
+        },
+        {
+          "bar": 145,
+          "symbol": "TSLAX",
+          "side": "sell",
+          "qty": 1.2026457595766236,
+          "price": 418.2679557621216,
+          "proceeds": 502.52515518073415,
+          "pnl": 11.525155180734146
+        },
+        {
+          "bar": 198,
+          "symbol": "NVDAX",
+          "side": "sell",
+          "qty": 3.3201582703563814,
+          "price": 152.5139071554703,
+          "proceeds": 505.8639398764134,
+          "pnl": 14.863939876413383
+        }
+      ],
+      "nreal": {
+        "NVDAX": 285,
+        "TSLAX": 286
+      }
+    }
+  ],
+  "total_pnl": 38.93138975087231,
+  "trades": 148,
+  "rounds": 23,
+  "wins": 8,
+  "worst_maxdd": 0.09823268605454505
+}
