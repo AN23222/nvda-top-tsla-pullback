@@ -43,7 +43,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from strategy import (  # noqa: E402
     BIG_NOTIONAL, CLOSE_MS, ENTRY_MS, MAX_ORDERS_PER_BAR, MAX_SLIPPAGE_BPS,
-    NVDA, TSLA, Strategy, TP_NVDA, TP_TSLA,
+    NVDA, SL, TSLA, Strategy, TP_NVDA, TP_TSLA,
 )
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
@@ -134,7 +134,8 @@ def windows(start_day: datetime.date, end_day: datetime.date) -> list:
 
 
 def run_window(w: dict, start_utc: int, tp_nvda: float = TP_NVDA,
-               tp_tsla: float = TP_TSLA, max_slip_bps: int = MAX_SLIPPAGE_BPS) -> dict:
+               tp_tsla: float = TP_TSLA, max_slip_bps: int = MAX_SLIPPAGE_BPS,
+               sl: float | None = SL) -> dict:
     """Replay one 24 h window. Returns PnL, trades, rounds, wins, maxDD and
     per-leg PnL. Orders decided on bar i fill at bar i+1's open."""
     maxslip = max_slip_bps / 10_000
@@ -148,7 +149,7 @@ def run_window(w: dict, start_utc: int, tp_nvda: float = TP_NVDA,
     leg_pnl = {s: 0.0 for s in SYMS}
     leg_trades = {s: 0 for s in SYMS}
     trade_log = []  # every fill, for auditability
-    strat = Strategy(cash, tp_nvda=tp_nvda, tp_tsla=tp_tsla)
+    strat = Strategy(cash, tp_nvda=tp_nvda, tp_tsla=tp_tsla, sl=sl)
     pending = []  # (order, decide_close, decide_eq, decide_i)
 
     def execute(pending_orders, bar_i):
@@ -291,13 +292,22 @@ def main() -> int:
                     help="TSLA take-profit, e.g. 1.025 (default: %(default)s)")
     ap.add_argument("--max-slip-bps", type=int, default=MAX_SLIPPAGE_BPS,
                     help="max slippage in bps (default: %(default)s)")
+    ap.add_argument("--sl", type=float, default=None,
+                    help="stop loss in percent from entry close, e.g. 5 = -5%% "
+                         "(default: no stop loss unless strategy.SL is set)")
     args = ap.parse_args()
+    sl_mult = None
+    if args.sl is not None and args.sl > 0:
+        sl_mult = 1 - args.sl / 100
+    elif args.sl is None:
+        sl_mult = SL
     start_day = datetime.date.fromisoformat(args.from_)
     end_day = datetime.date.fromisoformat(args.to)
     ws = windows(start_day, end_day)
     rows = []
+    sl_txt = "none" if sl_mult is None else f"-{(1 - sl_mult) * 100:.0f}%"
     print(f"windows: {len(ws)}  (start ${START_CASH:,.0f}, fee {FEE*10000:.0f} bps, "
-          f"slip {SLIP*10000:.0f} bps, max slip {MAX_SLIPPAGE_BPS} bps)")
+          f"slip {SLIP*10000:.0f} bps, max slip {MAX_SLIPPAGE_BPS} bps, SL {sl_txt})")
     print(f"{'window':<18} {'PnL':>9} {'trades':>7} {'rounds':>7} "
           f"{'win':>5} {'maxDD':>7} {'NVDA':>9} {'TSLA':>9}")
     tot = 0.0
@@ -305,7 +315,7 @@ def main() -> int:
     worst_dd = 0.0
     for tag, start, w in ws:
         r = run_window(w, start, tp_nvda=args.tp_nvda, tp_tsla=args.tp_tsla,
-                         max_slip_bps=args.max_slip_bps)
+                         max_slip_bps=args.max_slip_bps, sl=sl_mult)
         rows.append({"window": tag, **r})
         tot += r["pnl"]
         tot_trades += r["trades"]

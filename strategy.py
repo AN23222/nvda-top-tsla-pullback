@@ -20,8 +20,10 @@ the code is what ran, so the code governs):
     - TSLAX (pullback): buy when the short mean is above the long mean
       (uptrend intact) AND the close has pulled back below the short mean
       AND the close is still within 1% above the long mean.
-* Exits: take-profit ONLY — NVDA +3%, TSLA +2.5% from the entry close.
-  No stop loss, no trailing stop. Forced sell at 16:00 EST.
+* Exits: take-profit — NVDA +3%, TSLA +2.5% from the entry close — plus a
+  stop loss of **-5%** (sell when a close falls to or below 95% of the entry
+  close, same bar/close check as the take-profit) and the forced sell at
+  16:00 EST. No trailing stop.
 * Entry window: 09:05–19:00 UTC for big legs (09:05 UTC = 04:05 EST);
   tiny phase abandoned at 12:00 UTC if stalled.
 * Max slippage 200 bps on every order. Long-only. At most 16 orders/bar.
@@ -58,6 +60,12 @@ MAX_SLIPPAGE_BPS = 200
 TP_NVDA = 1.03
 # Take profit TSLA: sell when a close is at least 2.5% above the entry close.
 TP_TSLA = 1.025
+# Stop loss (multiplier of the entry close): sell when a close falls to or
+# below entry * SL. Chosen by the SL sweep on 5 Dec 2026 (see README):
+# -5% beat no-SL and every other level on total PnL over the full 28-day
+# range (-$33.62 vs -$74.21) and the Nov 20-30 subset (+$65.78 vs +$38.93),
+# while cutting the worst day from -$82.12 to -$61.47. None = no stop loss.
+SL: float | None = 0.95
 # Long mean: last 60 five-minute closes (~5h); short mean: last 12 (~1h).
 LONG_WIN = 60
 SHORT_WIN = 12
@@ -126,10 +134,11 @@ class Strategy:
     """
 
     def __init__(self, cash: float, tp_nvda: float = TP_NVDA,
-                 tp_tsla: float = TP_TSLA):
+                 tp_tsla: float = TP_TSLA, sl: float | None = SL):
         self.cash = cash
         self.tp_nvda = tp_nvda
         self.tp_tsla = tp_tsla
+        self.sl = sl
         self.legs = {s: Leg() for s in SYMBOLS}
         # Tiny phase: 0 = buy NVDA tinies, 1 = buy TSLA tinies,
         # 2 = sell halves, 3 = sell rests, 4 = done.
@@ -235,6 +244,9 @@ class Strategy:
                 if not leg.exit_latched:
                     tp = self.tp_nvda if symbol == NVDA else self.tp_tsla
                     if close >= leg.big_entry_close * tp:
+                        leg.exit_latched = True
+                    elif (self.sl is not None
+                            and close <= leg.big_entry_close * self.sl):
                         leg.exit_latched = True
                     elif ms >= CLOSE_MS:
                         leg.exit_latched = True

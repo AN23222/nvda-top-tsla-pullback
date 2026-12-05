@@ -3,7 +3,7 @@
 A two-leg intraday strategy for tokenized stocks (NVDAX + TSLAX, Raydium
 pools on Solana): NVDA trades a **support bounce near the long mean**
 ("TOP"), TSLA trades a **pullback inside an uptrend** — both with
-take-profit-only exits and **no stop loss**. Plus a standalone backtester
+take-profit exits and a **−5% stop loss**. Plus a standalone backtester
 that replays it on real 5-minute pool data.
 
 This is a research artifact, not a money machine. Over the full bundled
@@ -16,10 +16,12 @@ The strategy was built for the make.fun stocks-race 24 h bounty
 (2 Dec 2026, $100, free entry). The original "Support" bot finished the
 live race **rank 3 of 6,820 at +$10.91 (+1.09%)** and won $7. This repo
 ports its chosen successor variant — NVDA TOP (2%/≥3%/TP 3%) + TSLA
-pullback TP 2.5% without SL — from the TypeScript competition bot
+pullback TP 2.5% — from the TypeScript competition bot
 (`original/main.ts`) into clean standalone Python, with the backtest
-harness and data so anyone can reproduce the numbers. No make.fun kit,
-no credentials, no wallet, no API keys anywhere in this repo.
+harness and data so anyone can reproduce the numbers. The original had
+no stop loss; a **−5% stop loss was added on 5 Dec 2026** after sweeping
+1–10% (see Results). No make.fun kit, no credentials, no wallet, no API
+keys anywhere in this repo.
 
 ## The rules, exactly
 
@@ -36,22 +38,28 @@ per asset; $982 of the $1,000 deployed):
 
 | leg | entry (5-min close, 09:05–19:00 UTC) | exit |
 |---|---|---|
-| **NVDAX** — support bounce | close within **2%** of the long mean (last 60 closes, ~5 h) **and** at least **3%** below the running high | take-profit **+3%** from entry close, or forced sell 16:00 EST |
-| **TSLAX** — pullback | short mean (last 12 closes, ~1 h) **above** long mean (uptrend intact) **and** close pulled back **below** the short mean **and** close still within **1% above** the long mean | take-profit **+2.5%** from entry close, or forced sell 16:00 EST |
+| **NVDAX** — support bounce | close within **2%** of the long mean (last 60 closes, ~5 h) **and** at least **3%** below the running high | take-profit **+3%** from entry close, **stop loss −5%** from entry close, or forced sell 16:00 EST |
+| **TSLAX** — pullback | short mean (last 12 closes, ~1 h) **above** long mean (uptrend intact) **and** close pulled back **below** the short mean **and** close still within **1% above** the long mean | take-profit **+2.5%** from entry close, **stop loss −5%** from entry close, or forced sell 16:00 EST |
 
-**No stop loss, no trailing stop.** A signal needs at least 24 closes of
-history. If the tiny phase stalls past 12:00 UTC it is abandoned so the
-big legs are not starved. Deterministic: decisions depend only on bar
-closes, never on the clock or randomness.
+**Stop loss −5% from the entry close**, checked on the same 5-minute
+close as the take-profit (a close at or below 95% of the entry close
+sells the leg in full; the exit latches until flat, like the TP). Change
+it with `--sl` (percent, e.g. `--sl 2`); `--sl 0` disables it. **No
+trailing stop.** A signal needs at least 24 closes of history. If the
+tiny phase stalls past 12:00 UTC it is abandoned so the big legs are not
+starved. Deterministic: decisions depend only on bar closes, never on
+the clock or randomness.
 
 ## How to run
 
 Python 3.10+, no third-party dependencies.
 
 ```bash
-python3 backtest.py                       # full bundled range, 21 Oct – 30 Nov
+python3 backtest.py                       # full bundled range, 21 Oct – 30 Nov (SL −5% default)
 python3 backtest.py --from 2026-11-20 --to 2026-11-30
 python3 backtest.py --tp-tsla 1.03        # parent variant: TSLA TP 3%
+python3 backtest.py --sl 2                # stop loss −2% instead of the −5% default
+python3 backtest.py --sl 0                # no stop loss (the original design)
 python3 backtest.py --json results/out.json
 ```
 
@@ -70,20 +78,46 @@ These are the race's published fees
 
 ## Results (reproduced — run it yourself)
 
-Full bundled range, **28 windows, 21 Oct – 30 Nov 2026**:
+Full bundled range, **28 windows, 21 Oct – 30 Nov 2026**, with the **−5%
+stop loss** (the default; `--sl 0` reproduces the original no-SL numbers):
 
 | | PnL | mean/day | win rate | positive days | worst maxDD |
 |---|---:|---:|---:|---:|---:|
-| **total** | **−$74.21** | −$2.65 | 29.1% (30/103 rounds) | 14/28 | 9.82% |
-| NVDA leg | −$74.16 | | | | |
-| TSLA leg | −$0.04 | | | | |
+| **total** | **−$33.62** | −$1.20 | 29.1% (30/103 rounds) | 14/28 | 6.60% |
+| NVDA leg | −$51.59 | | | | |
+| TSLA leg | +$17.98 | | | | |
 
 The November subset the variant was picked on (6 windows, 20–30 Nov):
-**+$38.93** (mean +$6.49/day, 34.8% win rate) — but that is one day:
+**+$65.78** (mean +$10.96/day, 34.8% win rate) — but that is one day:
 **23 Nov +$102.64**, when NVDA spiked ~+17% while the leg was held. Without
-it, November is −$63.71 and the full range is −$176.85. Worst day:
-**20 Nov −$82.12** — both legs rode down to the forced 16:00 EST sell,
-exactly what no-stop-loss means.
+it, November is −$36.86 and the full range is −$136.26. Worst day:
+**04 Nov −$61.47** (20 Nov is now −$55.27 — the stop cut both legs
+before the forced 16:00 EST sell).
+
+### Before / after the stop loss
+
+| | no SL (original) | SL −5% (now) |
+|---|---:|---:|
+| full range total | −$74.21 | **−$33.62** |
+| full mean/day | −$2.65 | −$1.20 |
+| full win rate | 29.1% | 29.1% |
+| full worst day | −$82.12 (20 Nov) | −$61.47 (04 Nov) |
+| full worst maxDD | 9.82% | 6.60% |
+| Nov 20–30 subset | +$38.93 | **+$65.78** |
+| TSLA leg (full) | −$0.04 | +$17.98 |
+| NVDA leg (full) | −$74.16 | −$51.59 |
+
+The stop does **not** make the strategy profitable — the full range is
+still −$33.62. It cuts the loss by $40.59, caps the worst day, and turns
+the TSLA leg positive, while the NVDA leg still carries the loss.
+
+Sweep (total PnL, full range): none −$74.21, −1% −$76.13, −2% −$39.00,
+−3% −$55.80, **−5% −$33.62**, −8% −$65.24, −10% −$81.77. −5% was chosen
+because it has the best total on the full range *and* the second-best on
+the subset (+$65.78); −1% wins the subset (+$80.79) but is worse than
+no-SL on the full range and craters the win rate to 20.4%, so it was
+rejected as an overfit to the cherry-picked 6 days. Full sweep table and
+per-window numbers: [`results/backtest_2026-12-05.md`](results/backtest_2026-12-05.md).
 
 Per-window table: [`results/backtest_2026-12-05.md`](results/backtest_2026-12-05.md).
 
@@ -101,9 +135,10 @@ actually produces on the bundled data.
 ## Risk disclaimer
 
 **Backtests are not promises.** This strategy lost money over the full
-28-day backtest, has no stop loss (a bad day cost −$82.12, −8.2% of
-capital), and its positive November result depends on a single spike day.
-The "$10/day in December" line in the original notes rests on 3 days.
+28-day backtest (−$33.62 with the −5% stop loss; −$74.21 without it),
+its worst day cost −$61.47 (−6.1% of capital), and its positive November
+result depends on a single spike day. The "$10/day in December" line in
+the original notes rests on 3 days.
 Tokenized-stock pools are thin, prices gap, and past pool behaviour does
 not predict the next race window. Do not trade real money on this without
 your own validation, and never with money you cannot afford to lose.
