@@ -46,6 +46,23 @@ tiger db query --file tiger/load_ohlcv.sql
 tiger db query --command "SELECT symbol, count(*), min(ts), max(ts) FROM ohlcv_5m GROUP BY symbol;"
 ```
 
+### Direct load (no CLI login needed)
+
+If `tiger auth login` (OAuth device flow) is unavailable, load with the
+service connection string from the console instead — the credentials file
+the console offers for download (`tiger-cloud-<service>-credentials.txt`)
+holds it. Any Postgres client works, e.g. with `psql`:
+
+```bash
+psql "$SERVICE_URL" -f tiger/schema.sql -f tiger/load_ohlcv.sql
+```
+
+This is the path actually used on 6 Dec 2026 (OAuth device flow returned
+"authorization service is unavailable"; direct TCP also needs the Muse
+`other_tcp` permission set to Ask). Verified loaded: 21,031 rows
+(11,392 NVDAX + 9,639 TSLAX), 20 Oct 2026 21:20 – 1 Dec 2026 03:55 UTC,
+table confirmed as a TimescaleDB hypertable.
+
 ## Connect the agent
 
 ```bash
