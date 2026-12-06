@@ -10,6 +10,16 @@ This is a research artifact, not a money machine. Over the full bundled
 history (28 trading days) it **loses** money — read the results before
 running it anywhere near real capital.
 
+## Tiger Cloud integration (MLH challenge)
+
+The same OHLCV data also lives in a Tiger Cloud (TimescaleDB) service so an
+AI agent can query and analyse it in plain language via Tiger MCP — see
+`tiger/README.md`. Setup: `tiger auth login`, `tiger service create --name
+nvda-tsla --cpu shared` (free tier), `tiger db query --file tiger/schema.sql`,
+`python3 tiger/build_load_sql.py`, `tiger db query --file tiger/load_ohlcv.sql`,
+`tiger mcp install antigravity`. MLH submission draft:
+`MLH-SUBMISSION-TIGER.md`.
+
 ## Origin
 
 The strategy was built for the make.fun stocks-race 24 h bounty
